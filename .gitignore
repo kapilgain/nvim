@@ -40,3 +40,6 @@ luac.out
 *.hex
 
 tmp/
+
+/graphify-out/*
+!/graphify-out/graph.json
