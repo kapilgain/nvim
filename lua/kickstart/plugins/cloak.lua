@@ -1,6 +1,6 @@
 return {
   "laytan/cloak.nvim",
-  config = {
+  opts = {
     enabled = true,
     cloak_character = "*",
     -- The applied highlight group (colors) on the cloaking, see `:h highlight`.

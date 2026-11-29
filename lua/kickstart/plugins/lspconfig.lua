@@ -15,7 +15,7 @@ return {
       { "williamboman/mason.nvim", config = true }, -- NOTE: Must be loaded before dependents
       "williamboman/mason-lspconfig.nvim",
       "WhoIsSethDaniel/mason-tool-installer.nvim",
-      "Hoffs/omnisharp-extended-lsp.nvim",
+      -- "Hoffs/omnisharp-extended-lsp.nvim", -- Re-enable with the OmniSharp server below.
 
       -- Useful status updates for LSP.
       -- NOTE: `opts = {}` is the same as calling `require('fidget').setup({})`
@@ -175,13 +175,12 @@ return {
         -- C/C++
         clangd = {},
 
-        -- C#
-        omnisharp = {
-          handlers = {
-            -- https://github.com/Hoffs/omnisharp-extended-lsp.nvim?tab=readme-ov-file#omnisharp-settings
-            ["textDocument/definition"] = require("omnisharp_extended").handler,
-          },
-        },
+        -- C# (paused until https://github.com/mason-org/mason-registry/issues/18101 is resolved)
+        -- omnisharp = {
+        --   handlers = {
+        --     ["textDocument/definition"] = require("omnisharp_extended").handler,
+        --   },
+        -- },
 
         -- Go
         gopls = {
@@ -272,8 +271,6 @@ return {
 
         -- C#
         "netcoredbg",
-        -- https://github.com/OmniSharp/omnisharp-roslyn/issues/2574#issuecomment-1757317407
-        "omnisharp",
 
         -- Docker
         "hadolint",
