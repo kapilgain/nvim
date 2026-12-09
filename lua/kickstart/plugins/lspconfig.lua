@@ -285,7 +285,7 @@ return {
         "checkstyle",
         "google-java-format",
         "java-debug-adapter",
-        "jdtls",
+        -- "jdtls",
 
         -- Jinja
         "djlint",
